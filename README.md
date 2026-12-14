@@ -4,7 +4,7 @@
 A full-stack online store built with Python (Django) and PostgreSQL.
 
 ## Planned Features
-- User registration and login
+- User registration and logins
 - Product listing, search, and filtering
 - Shopping cart and checkout
 - Order history
